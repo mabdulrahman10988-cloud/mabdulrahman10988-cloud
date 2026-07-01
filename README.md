@@ -18,28 +18,8 @@
 
 ---
 
-## 📜 Certifications
 
-| Certificate | Issuer | Grade |
-|---|---|---|
-| Foundations of Cybersecurity | Google (Coursera) | 97% |
-| Play It Safe: Manage Security Risks | Google (Coursera) | 88% |
-| Crash Course on Python | Google (Coursera) | 96% |
-| Python Data Structures | University of Michigan | 99% |
-| Programming for Everybody | University of Michigan | 95% |
 
----
 
-## 🚀 Projects
 
-> 🔨 Currently building — check back soon!
 
----
-
-## 📊 GitHub Stats
-
-![AbdulRahman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=mabdulrahman10988-cloud&show_icons=true&theme=dark)
-
----
-
-*Open to internship opportunities in Pakistan — paid or unpaid. Let's connect!*
