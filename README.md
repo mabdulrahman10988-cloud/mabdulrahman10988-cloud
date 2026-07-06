@@ -1,7 +1,7 @@
 # Hi, I'm Muhammad AbdulRahman 👋
 
-🎓 CS Student @ Institute of Space Technology, Islamabad (Semester 4)  
-🔭 Currently building projects in Python, Flask & Cybersecurity  
+🎓 CS Student @ Institute of Space Technology, Islamabad  
+🔭 Currently building projects in Python, Machine Learning Cybersecurity  
 🌱 Learning: Web Development | Network Security | AI/ML  
 📫 Reach me: mandulrahmanthree@gmail.com  
 📍 Islamabad, Pakistan  
